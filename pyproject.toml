@@ -1,0 +1,19 @@
+[project]
+name = "automation-python"
+version = "0.1.0"
+description = "This repository demonstrates automation using Python, where repetitive and rule-based tasks are handled programmatically to improve efficiency, accuracy, and consistency."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    black==26.1.0
+    click==8.3.1
+    colorama==0.4.6
+    et_xmlfile==2.0.0
+    isort==7.0.0
+    openpyxl==3.1.5
+    packaging==26.0
+    pathspec==1.0.4
+    platformdirs==4.5.1
+    pytokens==0.4.1
+    uv==0.9.28
+]
